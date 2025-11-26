@@ -51,7 +51,41 @@
 
 ## 🌟 Featured Projects
 
-- 📝 [[Blog-System]((https://github.com/ahmedassem26/Blog-System-Frontend))](https://github.com/ahmedassem26/Blog-System-Frontend) ([https://github.com/ahmedassem26/Blog-System-Backend](https://github.com/ahmedassem26/Blog-System-Backend)) – Full-stack web app using React.js and Express.js
+### 🛒 CustLink – Marketplace 
+
+- Frontend for a classifieds marketplace (similar to OLX)
+- Dynamic listings, item details, and search & filtering system
+- Built with scalable state management and server-state handling
+- Focused on performance, UX, and responsive design
+
+**Tech Stack:** Next.js, React, React Query, Zustand, Tailwind CSS
+
+> My role: Frontend developer — UI development, global state management, and API integration.
+
+
+
+### 🧠 Malaz – Mental Health Support Platform (Graduation Project)
+🔗 Repo: https://github.com/ahmedassem26/Malaz-Frontend  
+- Full Stack platform for booking therapists and providing anonymous mental health support
+- Includes authentication, role-based dashboards (admin / doctor / patient)
+- Anonymous community feature for safe communication
+- Focus on UI/UX and user experience
+
+**Tech Stack:** React, Tailwind CSS, React Query, Zustand, Node.js, Express.js, MongoDB
+
+> My role: Frontend-focused & UI/UX implementation, authentication screens, role-based dashboards, and booking flows.
+
+
+
+### 📝 Blog System (Full Stack)
+
+- Full-stack blogging platform with authentication, CRUD, and REST APIs
+- Built to apply real-world project structure and backend logic
+
+🔗 **Frontend:** https://github.com/ahmedassem26/Blog-System-Frontend  
+🔗 **Backend:** https://github.com/ahmedassem26/Blog-System-Backend
+
+> My role: Full-stack developer — implemented frontend, backend, authentication, database design, and REST API integration.
 
 
 ---
