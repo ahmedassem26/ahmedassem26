@@ -5,7 +5,7 @@
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Kalam&weight=700&pause=1000&color=2196F3&center=true&width=520&lines=Software+Engineer;React+%2B+Next.js+%2B+TypeScript;Building+multi-tenant+ERP+%26+dashboard+systems;Bilingual+EN%2FAR+interfaces%2C+RTL+by+default" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Kalam&weight=700&pause=1000&color=2196F3&center=true&width=520&lines=Frontend+Software+Engineer;React+%2B+Next.js+%2B+TypeScript;Building+ERP+%26+dashboard+systems;Bilingual+EN%2FAR+interfaces%2C+RTL+by+default" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -19,11 +19,11 @@
 
 ## About Me
 
-- Software Engineer building production React and Next.js applications — currently at **Qusah Stores (Riyadh, SA)**.
-- I work on **multi-tenant ERP and dashboard systems**: field sales, warehouse, HR, payroll, CRM.
+- Frontend engineer with **1.5+ years** shipping production React and Next.js apps, currently at **Qusah Stores (Riyadh, SA)**.
+- I build **ERP and dashboard systems**: field sales, distribution, warehouse, HR, payroll and CRM, with complex role-based workflows on the Next.js App Router.
 - Native Arabic speaker. I build **bilingual EN/AR interfaces with full RTL support** as a default, not a retrofit.
-- Background in **UI/UX** (Figma, Google UX certified) — I can take a design from concept to production without losing intent.
-- BS in Mechatronics Engineering, Mansoura University · MERN Full Stack diploma, ITI Mansoura.
+- Background in **UI/UX** (Figma, Google UX certified), so I take designs from concept to production without losing intent.
+- BS in Mechatronics Engineering, Mansoura University · MERN Full Stack diploma, ITI.
 
 > Most of my recent work lives in private company repositories, so this profile shows a fraction of it.
 > **[ahmed-assem-portfolio.vercel.app](https://ahmed-assem-portfolio.vercel.app)** has the full case studies and a downloadable CV.
@@ -32,23 +32,27 @@
 
 ## What I'm Building
 
-**Sales Hero — multi-tenant field-sales & warehouse ERP** · *Qusah Stores* · `private`
-Own the frontend: ~50 screens across 21 modules in Next.js 16 App Router, React 19 and TypeScript.
-Shipped a 9-status purchase-order approval pipeline and a standalone **driver PWA** with GPS geofencing and
-proof-of-delivery capture. Wrote **custom lint tooling** enforcing RTL-safe, design-token-only styling — so
-bilingual layout and theming defects get caught by the toolchain instead of QA.
-`Next.js 16` `React 19` `TypeScript` `TanStack Query` `Zustand` `Tailwind v4` `ShadCN/UI` `next-intl`
+**Sales Hero: field-sales & distribution ERP** · *Qusah Stores* · `private`
+Sole frontend developer on the group's in-house ERP, in production across **3 group companies and 119 employees**.
+Built the whole web client from the start (**84 routes, 460+ commits**), working directly with the backend team to turn API specs into features.
 
-**Nexus Smart Solutions** — *Dubai, UAE* · Four products in nine months
-- **[nexusdxb-erp.com](https://nexusdxb-erp.com)** — multi-tenant ERP: HR, payroll, payslips, CRM, dashboards, custom theming, localization
-- **[mail.nexus-dxb.com](http://mail.nexus-dxb.com)** — internal webmail client with compose, inbox and real-time state
-- **Nexus WA** — internal WhatsApp gateway for business communication automation
-- **[nexus-dxb.com](http://nexus-dxb.com)** — company site in Next.js with Framer Motion and Spline 3D
+- **13-status purchase-order workflow** from sales approval through warehouse to delivery, with multi-driver dispatch, returns and cross-company orders
+- **Role-based access layer** covering 198 privileges across 23 modules, so the UI always matches what the server enforces
+- **Mobile-first driver PWA** with GPS check-in and proof-of-delivery photos
+- **KPI dashboard** with custom SVG charts, plus **Zaki**, an AI assistant that answers managers' questions about live sales data
+- **Finance flows**: credit ledger, VAT-aware pricing, price lists and payment collections, all in a bilingual AR/EN RTL interface
 
-**[Impact English Courses](https://impactenglishcourses.com)** — full-stack education platform, built and deployed solo
-Localized landing page and course/pricing system, Paymob payment integration with currency conversion,
-timed placement tests with audio, lead-generation booking flow, and an admin dashboard for leads,
-payments and test analytics.
+`Next.js 16` `React 19` `TypeScript` `TanStack Query` `Zustand` `Tailwind v4` `shadcn/ui` `next-intl` `PWA`
+
+**Nexus Smart Solutions** · *Dubai, UAE (remote)* · Four products in nine months
+- **[nexusdxb-erp.com](https://nexusdxb-erp.com)**: multi-tenant ERP for HR, payroll, payslips, CRM and dashboards, with custom theming and AR/EN localisation
+- **[mail.nexus-dxb.com](http://mail.nexus-dxb.com)**: internal webmail client with inbox, compose and real-time updates
+- **Nexus WA**: internal WhatsApp gateway for automated business messaging
+- **[nexus-dxb.com](http://nexus-dxb.com)**: company site in Next.js with Framer Motion and Spline 3D
+
+**[Impact English Courses](https://impactenglishcourses.com)**: full-stack course platform, built and deployed solo
+Localised landing page and pricing, Paymob payments with currency conversion, timed audio placement tests,
+free-session booking for lead generation, and an admin dashboard for leads, payments and test results.
 `React` `Express` `MongoDB` `Paymob` `Vercel` `Render`
 
 ---
@@ -68,14 +72,27 @@ payments and test analytics.
 ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=next.js)
 ![React Native](https://img.shields.io/badge/-React_Native-20232A?style=flat&logo=react)
 ![Expo](https://img.shields.io/badge/-Expo-000020?style=flat&logo=expo)
+![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![PWA](https://img.shields.io/badge/-PWA-5A0FC8?style=flat&logo=pwa&logoColor=white)
+
+**State & Data**
+
 ![TanStack Query](https://img.shields.io/badge/-TanStack_Query-FF4154?style=flat&logo=reactquery&logoColor=white)
+![SWR](https://img.shields.io/badge/-SWR-000000?style=flat&logo=vercel&logoColor=white)
 ![Zustand](https://img.shields.io/badge/-Zustand-443E38?style=flat)
 ![React Hook Form](https://img.shields.io/badge/-React_Hook_Form-EC5990?style=flat&logo=reacthookform&logoColor=white)
 ![Zod](https://img.shields.io/badge/-Zod-3E67B1?style=flat&logo=zod&logoColor=white)
+![Axios](https://img.shields.io/badge/-Axios-5A29E4?style=flat&logo=axios&logoColor=white)
+
+**UI & i18n**
+
 ![Tailwind CSS](https://img.shields.io/badge/-TailwindCSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-![ShadCN UI](https://img.shields.io/badge/-shadcn/ui-000000?style=flat&logo=shadcnui&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/-shadcn/ui-000000?style=flat&logo=shadcnui&logoColor=white)
+![Radix UI](https://img.shields.io/badge/-Radix_UI-161618?style=flat&logo=radixui&logoColor=white)
+![Material UI](https://img.shields.io/badge/-Material_UI-007FFF?style=flat&logo=mui&logoColor=white)
 ![Framer Motion](https://img.shields.io/badge/-Framer_Motion-0055FF?style=flat&logo=framer&logoColor=white)
-![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![next-intl](https://img.shields.io/badge/-next--intl-000000?style=flat&logo=next.js)
+![i18next](https://img.shields.io/badge/-i18next-26A69A?style=flat&logo=i18next&logoColor=white)
 
 **Backend**
 
@@ -88,41 +105,36 @@ payments and test analytics.
 
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)
-![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 ![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat&logo=vercel)
+![Cloudflare Workers](https://img.shields.io/badge/-Cloudflare_Workers-F38020?style=flat&logo=cloudflare&logoColor=white)
+![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 ![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+![Photoshop](https://img.shields.io/badge/-Photoshop-31A8FF?style=flat&logo=adobephotoshop&logoColor=white)
+![Illustrator](https://img.shields.io/badge/-Illustrator-FF9A00?style=flat&logo=adobeillustrator&logoColor=white)
+
+*Familiar with:* `Angular` `Nest.js`
 
 ---
 
-## Open Source & Personal Projects
+## Personal Projects
 
-### Malaz — Mental Health Booking Platform
-**[Live demo](https://malaz-iti.vercel.app)** · **[Repo](https://github.com/ahmedassem26/Malaz-Frontend)** · ITI group project
+### Mafia Party Game (React Native)
+Side project · used by around 40 players
 
-Platform for booking therapists with authentication, role-based dashboards (admin / doctor / patient),
-booking flows, and an anonymous community feature for safe peer support.
-
-`React` `Tailwind CSS` `React Query` `Axios` `ShadCN/UI` `Node.js` `Express.js` `MongoDB`
-
-> My role: frontend and UI/UX implementation — authentication screens, role-based dashboards, booking flows.
-
-### Mafia Party Game — React Native
-**[Repo](ADD_REPO_LINK)** · Side project
-
-Multiplayer party game with role-based game flow, animated transitions via Reanimated, full EN/AR
-localization, and OTA updates through EAS Build.
+Multiplayer party game with role-based game flow, Reanimated transitions, full EN/AR localisation,
+and over-the-air updates through EAS.
 
 `React Native (Expo)` `TypeScript` `NativeWind` `Zustand` `i18next`
 
-### CustLink — Classifieds Marketplace
-**[Live](ADD_LINK)** · **[Repo](ADD_REPO_LINK)**
+### Malaz: Mental Health Booking Platform
+**[Live demo](https://malaz-iti.vercel.app)** · **[Repo](https://github.com/ahmedassem26/Malaz-Frontend)** · ITI group project
 
-Frontend for an OLX-style classifieds marketplace: dynamic listings, item detail pages, and a
-search-and-filter system built on server-state caching and responsive layouts.
+Platform for booking therapists with authentication, role-based dashboards (admin / doctor / patient),
+booking flows, and an anonymous community for safe peer support.
 
-`Next.js` `React` `React Query` `Zustand` `Tailwind CSS`
+`React` `Tailwind CSS` `React Query` `Axios` `shadcn/ui` `Node.js` `Express.js` `MongoDB`
 
-> My role: frontend developer — UI development, global state management, API integration.
+> My role: frontend and UI/UX implementation: authentication screens, role-based dashboards, booking flows.
 
 ---
 
@@ -132,4 +144,3 @@ search-and-filter system built on server-state caching and responsive layouts.
 <a href="mailto:ahmedassem2610@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 <a href="https://www.linkedin.com/in/ahmed-assem-325116318/"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <a href="https://behance.net/ahmedassem42"><img src="https://img.shields.io/badge/-Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white"></a>
-<a href="https://wa.me/+201011611610" target="_blank"><img src="https://img.shields.io/badge/-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
